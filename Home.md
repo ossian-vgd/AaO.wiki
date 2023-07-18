@@ -2,4 +2,8 @@ Welcome to the VGD Champions wiki!  We will publish information here to help our
 
 Check out the member performance data at the following links,
 
+[Ancient Event Member Points](https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit?usp=sharing)
+
+[Bank Tracking Sheet](https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit#gid=1142841104)
+
 
