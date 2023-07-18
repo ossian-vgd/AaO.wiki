@@ -2,8 +2,7 @@ This is our clan website for publishing member performance data.
 
 <h1> Ancients </h1>
 Please visit the following link to see clan member performance for recent Ancients tournament points.
-
-https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit?usp=sharing
+[Ancient Event Member Points](https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit?usp=sharing)
 
 <h1> Weekly Chest counts </h1>
 
