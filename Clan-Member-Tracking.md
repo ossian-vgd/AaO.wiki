@@ -8,7 +8,8 @@ Please visit the following link to see clan member performance for recent Ancien
 <h1> Weekly Chest counts </h1>
 
 <h1> Bank Payments </h1>
+Please visit the following link to see clan member bank payments for CP runs.
 
-[Bank Tracking Sheet](https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit?usp=sharing)
+[Bank Tracking Sheet](https://docs.google.com/spreadsheets/d/1IwOOyqHJ471nEW6YCchtrPXTAWRtER8ZL8J4-ZudjnE/edit#gid=1142841104)
 
 <h1> Triumphant Rankings </h1>
