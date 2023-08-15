@@ -1,3 +1,5 @@
-![VGDLogo](https://github.com/ossian-vgd/vgdchampions/assets/139840841/728ed2dc-c5d3-46ac-8362-7dee8ac110bb)
+
+![rwar](https://github.com/ossian-vgd/vgdchampions/assets/139840841/151e3a6b-9778-4219-91db-c22d92e0c4e1)
+
 
 VGD Champions
