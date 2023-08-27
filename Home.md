@@ -15,9 +15,9 @@ Other relevant VGD links:
 
 [The Family Rules](https://bit.ly/VGDFamilyRules)
 
-Maybe also
-[The chests points system] (https://bit.ly/VGDPoints)
-[RoE?] (https://bit.ly/VGDFamilyRules)
+[The chests points system](https://bit.ly/VGDPoints)
+
+[RoE ](https://bit.ly/VGDFamilyRules)
 
 Then there's outliers.. 
 [Comp Calc] (https://bit.ly/k83CompCalc)
