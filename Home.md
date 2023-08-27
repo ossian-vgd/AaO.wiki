@@ -11,8 +11,8 @@ Check out the clan member tracking information at the following links,
 
 Other relevant VGD links:
 
-[The VGD chest chart / 500] (https://bit.ly/vgd500)
-[The Family Rules] (https://bit.ly/VGDFamilyRules)
+[The VGD chest chart / 500](https://bit.ly/vgd500)
+[The Family Rules](https://bit.ly/VGDFamilyRules)
 
 Maybe also
 [The chests points system] (https://bit.ly/VGDPoints)
