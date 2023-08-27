@@ -20,7 +20,11 @@ Other relevant VGD links:
 [RoE ](https://bit.ly/VGDFamilyRules)
  
 [Comp Calc](https://bit.ly/k83CompCalc)
+
 [CP Exchange cost calculator](https://bit.ly/CPEXCalc)
+
 [Outlaw list](https://bit.ly/K83Outlaws)
+
 [K83 Council](https://bit.ly/K83Council)
+
 [Title use](https://bit.ly/K83Titles)
