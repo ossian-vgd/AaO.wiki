@@ -1,9 +1,5 @@
 Welcome to AaO Clan info.  Hopefully we can provide info here that will help you play the game better.
 
-<h1> Battle Calculator </h1>
-
-[Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
-
 <h1> Ancients </h1>
 Please visit the following link to see clan member performance for recent Ancients tournament points.
 
@@ -13,3 +9,7 @@ Please visit the following link to see clan member performance for recent Ancien
 Please visit the following link to see clan member chest points on a week by week basis.
 
 [Clan Member Chest Points](https://docs.google.com/spreadsheets/d/1XFA1I-C6CdDkhDKyZZkkXzB8vj0QgkegeC0ntAshP4Q/edit?gid=1278485744#gid=1278485744)
+
+<h1> Battle Calculator </h1>
+
+[Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
