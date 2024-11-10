@@ -1,4 +1,5 @@
 <h1> Link to calculator </h1>
+
 [Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
 
 <h1> Lookup Total Leadership </h1>
