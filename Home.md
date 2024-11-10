@@ -4,9 +4,6 @@ Check out the battle calculator link,
 
 [Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
 
-
-Other relevant links:
-
 <h1> Ancients </h1>
 Please visit the following link to see clan member performance for recent Ancients tournament points.
 
