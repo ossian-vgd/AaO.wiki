@@ -2,6 +2,10 @@
 
 [Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
 
+This is the calculator interface and you enter leadership where blue circle is as shown below,
+
+[[/images/battle-calculator/battle-calculator-inputs.png]]
+
 <h1> Lookup Total Leadership </h1>
 When you attack an epic it pulls up the window with captain choices, your total leadership is in bottom left and circled in blue below,
 
