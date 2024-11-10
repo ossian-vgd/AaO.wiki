@@ -3,8 +3,7 @@
 [Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
 
 This is the calculator interface and you enter leadership where blue circle is as shown below.
-Run the workflow after entering leadership and refresh browser to see job running.  
-Click into job when finished and you will see results.
+Run the workflow after entering leadership and refresh browser to see job running. Click into job when finished and you will see results.
 
 [[/images/battle-calculator/battle-calculator-inputs.png]]
 
