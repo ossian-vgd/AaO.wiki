@@ -1,1 +1,1 @@
-[[/images/AaO.png|ALT TEXT]]
+AaO - The best clan striving to be the best.
