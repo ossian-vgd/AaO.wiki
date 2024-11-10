@@ -1,7 +1,6 @@
 Welcome to AaO Clan info.  Hopefully we can provide info here that will help you play the game better.
 
-Check out the battle calculator link,
-
+<h1> Battle Calculator </h1>
 [Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
 
 <h1> Ancients </h1>
