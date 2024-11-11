@@ -1,6 +1,8 @@
 <h1> Link to calculator </h1>
 
-[Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
+[Battle Calculator - Github](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
+
+[Battle Calculator - Open Site](https://ssamuels2000.pythonanywhere.com/)
 
 This is the calculator interface and you enter leadership where blue circle is as shown below.
 Run the workflow after entering leadership and refresh browser to see job running. Click into job when finished and you will see results.
