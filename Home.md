@@ -12,4 +12,6 @@ Please visit the following link to see clan member chest points on a week by wee
 
 <h1> Battle Calculator </h1>
 
-[Battle Calculator](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
+[Battle Calculator - Github](https://github.com/ossian-vgd/AaO/actions/workflows/troopsCalc.yml)
+
+[Battle Calculator - Open Site](https://ssamuels2000.pythonanywhere.com/)
