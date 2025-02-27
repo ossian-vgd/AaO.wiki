@@ -10,7 +10,7 @@ Please visit the following link to see clan member chest points on a week by wee
 
 [Alpha Main Clan Member Chest Points](https://docs.google.com/spreadsheets/d/1XFA1I-C6CdDkhDKyZZkkXzB8vj0QgkegeC0ntAshP4Q/edit?gid=1278485744#gid=1278485744)
 
-[Hellhounds Main Clan Member Chest Points](https://docs.google.com/spreadsheets/d/1fJhoPULycg5O8AWcAxzFjhI3VP7TsCJ_5nhDVapKwo4/edit?gid=1708569476#gid=1708569476)
+[Hellhounds Clan Member Chest Points](https://docs.google.com/spreadsheets/d/1fJhoPULycg5O8AWcAxzFjhI3VP7TsCJ_5nhDVapKwo4/edit?gid=1708569476#gid=1708569476)
 
 <h1> Battle Calculator </h1>
 
